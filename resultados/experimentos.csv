@@ -1,0 +1,266 @@
+experimento,n,algoritmo,repeticion,tiempo_total_ms,tiempo_medio_ms,memoria_pico_kb,exitos,total,tasa_exito,nota
+E1_equivalencia,400,directo_vs_r1cs,1,0.0000,0.000000,0.00,400,400,1.0000,coincidencias con el resultado esperado
+E2_tiempo,10,directo,1,0.0096,0.000960,0.55,10,10,1.0000,lote de boletos validos
+E2_tiempo,10,r1cs,1,0.3126,0.031260,4.80,10,10,1.0000,lote de boletos validos
+E2_tiempo,10,directo,2,0.0081,0.000810,0.55,10,10,1.0000,lote de boletos validos
+E2_tiempo,10,r1cs,2,0.3107,0.031070,4.84,10,10,1.0000,lote de boletos validos
+E2_tiempo,10,directo,3,0.0079,0.000790,0.55,10,10,1.0000,lote de boletos validos
+E2_tiempo,10,r1cs,3,0.3098,0.030980,4.84,10,10,1.0000,lote de boletos validos
+E2_tiempo,10,directo,4,0.0079,0.000790,0.55,10,10,1.0000,lote de boletos validos
+E2_tiempo,10,r1cs,4,0.3113,0.031130,4.84,10,10,1.0000,lote de boletos validos
+E2_tiempo,10,directo,5,0.0084,0.000840,0.55,10,10,1.0000,lote de boletos validos
+E2_tiempo,10,r1cs,5,0.3077,0.030770,4.80,10,10,1.0000,lote de boletos validos
+E2_tiempo,50,directo,1,0.0314,0.000628,0.55,50,50,1.0000,lote de boletos validos
+E2_tiempo,50,r1cs,1,1.4927,0.029854,4.84,50,50,1.0000,lote de boletos validos
+E2_tiempo,50,directo,2,0.0316,0.000632,0.55,50,50,1.0000,lote de boletos validos
+E2_tiempo,50,r1cs,2,1.4944,0.029888,4.84,50,50,1.0000,lote de boletos validos
+E2_tiempo,50,directo,3,0.0333,0.000666,0.55,50,50,1.0000,lote de boletos validos
+E2_tiempo,50,r1cs,3,1.5007,0.030014,4.84,50,50,1.0000,lote de boletos validos
+E2_tiempo,50,directo,4,0.0320,0.000640,0.55,50,50,1.0000,lote de boletos validos
+E2_tiempo,50,r1cs,4,1.5789,0.031578,4.84,50,50,1.0000,lote de boletos validos
+E2_tiempo,50,directo,5,0.0314,0.000628,0.55,50,50,1.0000,lote de boletos validos
+E2_tiempo,50,r1cs,5,1.4986,0.029972,4.84,50,50,1.0000,lote de boletos validos
+E2_tiempo,100,directo,1,0.0609,0.000609,0.55,100,100,1.0000,lote de boletos validos
+E2_tiempo,100,r1cs,1,2.9879,0.029879,4.84,100,100,1.0000,lote de boletos validos
+E2_tiempo,100,directo,2,0.0590,0.000590,0.55,100,100,1.0000,lote de boletos validos
+E2_tiempo,100,r1cs,2,2.9284,0.029284,4.84,100,100,1.0000,lote de boletos validos
+E2_tiempo,100,directo,3,0.0591,0.000591,0.55,100,100,1.0000,lote de boletos validos
+E2_tiempo,100,r1cs,3,2.9688,0.029688,4.84,100,100,1.0000,lote de boletos validos
+E2_tiempo,100,directo,4,0.0590,0.000590,0.55,100,100,1.0000,lote de boletos validos
+E2_tiempo,100,r1cs,4,2.9480,0.029480,4.84,100,100,1.0000,lote de boletos validos
+E2_tiempo,100,directo,5,0.0584,0.000584,0.55,100,100,1.0000,lote de boletos validos
+E2_tiempo,100,r1cs,5,2.9507,0.029507,4.84,100,100,1.0000,lote de boletos validos
+E2_tiempo,500,directo,1,0.2754,0.000551,0.55,500,500,1.0000,lote de boletos validos
+E2_tiempo,500,r1cs,1,14.4852,0.028970,4.84,500,500,1.0000,lote de boletos validos
+E2_tiempo,500,directo,2,0.2748,0.000550,0.55,500,500,1.0000,lote de boletos validos
+E2_tiempo,500,r1cs,2,14.3630,0.028726,4.84,500,500,1.0000,lote de boletos validos
+E2_tiempo,500,directo,3,0.2756,0.000551,0.55,500,500,1.0000,lote de boletos validos
+E2_tiempo,500,r1cs,3,14.7482,0.029496,4.84,500,500,1.0000,lote de boletos validos
+E2_tiempo,500,directo,4,0.2927,0.000585,0.55,500,500,1.0000,lote de boletos validos
+E2_tiempo,500,r1cs,4,14.9663,0.029933,4.84,500,500,1.0000,lote de boletos validos
+E2_tiempo,500,directo,5,0.3345,0.000669,0.55,500,500,1.0000,lote de boletos validos
+E2_tiempo,500,r1cs,5,14.6855,0.029371,4.84,500,500,1.0000,lote de boletos validos
+E2_tiempo,1000,directo,1,0.5468,0.000547,0.55,1000,1000,1.0000,lote de boletos validos
+E2_tiempo,1000,r1cs,1,29.9658,0.029966,4.84,1000,1000,1.0000,lote de boletos validos
+E2_tiempo,1000,directo,2,0.5362,0.000536,0.55,1000,1000,1.0000,lote de boletos validos
+E2_tiempo,1000,r1cs,2,28.7846,0.028785,4.84,1000,1000,1.0000,lote de boletos validos
+E2_tiempo,1000,directo,3,0.5564,0.000556,0.55,1000,1000,1.0000,lote de boletos validos
+E2_tiempo,1000,r1cs,3,28.7751,0.028775,4.84,1000,1000,1.0000,lote de boletos validos
+E2_tiempo,1000,directo,4,0.5461,0.000546,0.55,1000,1000,1.0000,lote de boletos validos
+E2_tiempo,1000,r1cs,4,29.1602,0.029160,4.84,1000,1000,1.0000,lote de boletos validos
+E2_tiempo,1000,directo,5,0.5638,0.000564,0.55,1000,1000,1.0000,lote de boletos validos
+E2_tiempo,1000,r1cs,5,33.3783,0.033378,4.84,1000,1000,1.0000,lote de boletos validos
+E2_tiempo,5000,directo,1,2.8430,0.000569,0.55,5000,5000,1.0000,lote de boletos validos
+E2_tiempo,5000,r1cs,1,146.8748,0.029375,4.84,5000,5000,1.0000,lote de boletos validos
+E2_tiempo,5000,directo,2,2.7642,0.000553,0.55,5000,5000,1.0000,lote de boletos validos
+E2_tiempo,5000,r1cs,2,146.1864,0.029237,4.84,5000,5000,1.0000,lote de boletos validos
+E2_tiempo,5000,directo,3,2.7419,0.000548,0.55,5000,5000,1.0000,lote de boletos validos
+E2_tiempo,5000,r1cs,3,147.1427,0.029429,4.84,5000,5000,1.0000,lote de boletos validos
+E2_tiempo,5000,directo,4,2.7358,0.000547,0.55,5000,5000,1.0000,lote de boletos validos
+E2_tiempo,5000,r1cs,4,146.6418,0.029328,4.84,5000,5000,1.0000,lote de boletos validos
+E2_tiempo,5000,directo,5,3.1151,0.000623,0.55,5000,5000,1.0000,lote de boletos validos
+E2_tiempo,5000,r1cs,5,169.1018,0.033820,4.84,5000,5000,1.0000,lote de boletos validos
+E3_schnorr,1,prove+verify,1,0.0740,0.074000,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,2,0.0263,0.026300,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,3,0.0218,0.021800,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,4,0.0197,0.019700,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,5,0.0212,0.021200,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,6,0.0196,0.019600,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,7,0.0191,0.019100,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,8,0.0197,0.019700,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,9,0.0195,0.019500,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,10,0.0203,0.020300,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,11,0.0190,0.019000,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,12,0.0193,0.019300,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,13,0.0186,0.018600,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,14,0.0202,0.020200,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,15,0.0184,0.018400,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,16,0.0178,0.017800,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,17,0.0182,0.018200,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,18,0.0185,0.018500,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,19,0.0196,0.019600,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,20,0.0184,0.018400,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,21,0.0180,0.018000,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,22,0.0180,0.018000,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,23,0.0203,0.020300,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,24,0.0174,0.017400,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,25,0.0191,0.019100,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,26,0.0194,0.019400,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,27,0.0202,0.020200,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,28,0.0192,0.019200,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,29,0.0187,0.018700,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,30,0.0186,0.018600,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,31,0.0188,0.018800,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,32,0.0186,0.018600,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,33,0.0200,0.020000,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,34,0.0193,0.019300,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,35,0.0196,0.019600,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,36,0.0193,0.019300,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,37,0.0191,0.019100,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,38,0.0177,0.017700,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,39,0.0192,0.019200,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,40,0.0181,0.018100,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,41,0.0193,0.019300,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,42,0.0256,0.025600,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,43,0.0190,0.019000,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,44,0.0177,0.017700,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,45,0.0182,0.018200,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,46,0.0182,0.018200,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,47,0.0192,0.019200,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,48,0.0189,0.018900,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,49,0.0186,0.018600,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,50,0.0193,0.019300,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,51,0.0188,0.018800,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,52,0.0182,0.018200,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,53,0.0192,0.019200,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,54,0.0190,0.019000,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,55,0.0190,0.019000,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,56,0.0194,0.019400,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,57,0.0174,0.017400,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,58,0.0195,0.019500,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,59,0.0201,0.020100,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,60,0.0181,0.018100,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,61,0.0194,0.019400,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,62,0.0183,0.018300,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,63,0.0172,0.017200,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,64,0.0185,0.018500,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,65,0.0186,0.018600,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,66,0.0190,0.019000,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,67,0.0184,0.018400,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,68,0.0192,0.019200,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,69,0.0196,0.019600,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,70,0.0199,0.019900,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,71,0.0190,0.019000,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,72,0.0194,0.019400,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,73,0.0193,0.019300,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,74,0.0188,0.018800,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,75,0.0187,0.018700,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,76,0.0188,0.018800,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,77,0.0183,0.018300,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,78,0.0187,0.018700,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,79,0.0178,0.017800,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,80,0.0185,0.018500,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,81,0.0190,0.019000,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,82,0.0188,0.018800,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,83,0.0195,0.019500,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,84,0.0186,0.018600,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,85,0.0188,0.018800,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,86,0.0191,0.019100,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,87,0.0179,0.017900,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,88,0.0164,0.016400,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,89,0.0183,0.018300,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,90,0.0190,0.019000,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,91,0.0185,0.018500,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,92,0.0193,0.019300,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,93,0.0191,0.019100,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,94,0.0195,0.019500,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,95,0.0188,0.018800,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,96,0.0189,0.018900,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,97,0.0187,0.018700,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,98,0.0198,0.019800,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,99,0.0433,0.043300,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,100,0.0208,0.020800,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,101,0.0548,0.054800,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,102,0.0220,0.022000,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,103,0.0202,0.020200,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,104,0.0187,0.018700,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,105,0.0195,0.019500,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,106,0.0195,0.019500,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,107,0.0191,0.019100,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,108,0.0232,0.023200,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,109,0.0190,0.019000,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,110,0.0389,0.038900,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,111,0.0333,0.033300,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,112,0.0209,0.020900,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,113,0.0192,0.019200,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,114,0.0191,0.019100,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,115,0.0188,0.018800,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,116,0.0186,0.018600,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,117,0.0187,0.018700,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,118,0.0195,0.019500,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,119,0.0190,0.019000,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,120,0.0188,0.018800,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,121,0.0198,0.019800,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,122,0.0187,0.018700,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,123,0.0183,0.018300,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,124,0.0187,0.018700,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,125,0.0189,0.018900,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,126,0.0193,0.019300,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,127,0.0195,0.019500,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,128,0.0192,0.019200,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,129,0.0178,0.017800,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,130,0.0182,0.018200,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,131,0.0181,0.018100,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,132,0.0184,0.018400,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,133,0.0182,0.018200,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,134,0.0181,0.018100,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,135,0.0193,0.019300,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,136,0.0181,0.018100,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,137,0.0177,0.017700,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,138,0.0192,0.019200,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,139,0.0183,0.018300,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,140,0.0202,0.020200,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,141,0.0190,0.019000,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,142,0.0187,0.018700,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,143,0.0182,0.018200,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,144,0.0195,0.019500,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,145,0.0187,0.018700,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,146,0.0187,0.018700,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,147,0.0189,0.018900,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,148,0.0192,0.019200,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,149,0.0177,0.017700,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,150,0.0190,0.019000,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,151,0.0182,0.018200,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,152,0.0182,0.018200,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,153,0.0181,0.018100,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,154,0.0180,0.018000,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,155,0.0189,0.018900,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,156,0.0186,0.018600,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,157,0.0185,0.018500,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,158,0.0200,0.020000,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,159,0.0206,0.020600,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,160,0.0194,0.019400,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,161,0.0209,0.020900,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,162,0.0203,0.020300,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,163,0.0191,0.019100,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,164,0.0198,0.019800,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,165,0.0196,0.019600,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,166,0.0205,0.020500,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,167,0.0200,0.020000,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,168,0.0196,0.019600,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,169,0.0182,0.018200,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,170,0.0176,0.017600,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,171,0.0172,0.017200,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,172,0.0182,0.018200,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,173,0.0196,0.019600,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,174,0.0187,0.018700,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,175,0.0238,0.023800,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,176,0.0190,0.019000,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,177,0.0183,0.018300,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,178,0.0170,0.017000,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,179,0.0188,0.018800,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,180,0.0181,0.018100,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,181,0.0185,0.018500,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,182,0.0178,0.017800,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,183,0.0194,0.019400,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,184,0.0181,0.018100,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,185,0.0187,0.018700,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,186,0.0185,0.018500,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,187,0.0183,0.018300,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,188,0.0184,0.018400,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,189,0.0176,0.017600,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,190,0.0179,0.017900,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,191,0.0184,0.018400,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,192,0.0188,0.018800,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,193,0.0173,0.017300,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,194,0.0190,0.019000,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,195,0.0182,0.018200,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,196,0.0185,0.018500,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,197,0.0180,0.018000,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,198,0.0191,0.019100,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,199,0.0191,0.019100,0.00,1,1,1.0000,prueba=12B
+E3_schnorr,1,prove+verify,200,0.0182,0.018200,0.00,1,1,1.0000,prueba=12B
+E4_deteccion,4,directo,1,0.0000,0.000000,0.00,4,4,1.0000,rechazos correctos de casos adversos
+E4_deteccion,4,r1cs,1,0.0000,0.000000,0.00,4,4,1.0000,rechazos correctos de casos adversos
+E4_aceptacion,100,directo,1,0.0000,0.000000,0.00,100,100,1.0000,aceptaciones correctas de validas
+E4_aceptacion,100,r1cs,1,0.0000,0.000000,0.00,100,100,1.0000,aceptaciones correctas de validas

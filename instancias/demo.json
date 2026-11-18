@@ -1,0 +1,381 @@
+{
+  "field": 2147483647,
+  "count": 25,
+  "instances": [
+    {
+      "label": "valida",
+      "public": {
+        "ticket_id": 42880484,
+        "attraction_code": 65,
+        "issue_day": 263,
+        "validity_days": 2,
+        "public_tag": 300417369,
+        "public_key": 520305961
+      },
+      "witness": {
+        "secret": 249813
+      },
+      "context": "CUSCO|ticket=42880484|attraction=65|day=263"
+    },
+    {
+      "label": "valida",
+      "public": {
+        "ticket_id": 80668969,
+        "attraction_code": 80,
+        "issue_day": 285,
+        "validity_days": 7,
+        "public_tag": 566564034,
+        "public_key": 893752809
+      },
+      "witness": {
+        "secret": 1876547
+      },
+      "context": "CUSCO|ticket=80668969|attraction=80|day=285"
+    },
+    {
+      "label": "valida",
+      "public": {
+        "ticket_id": 98051284,
+        "attraction_code": 99,
+        "issue_day": 252,
+        "validity_days": 10,
+        "public_tag": 687512367,
+        "public_key": 1844143019
+      },
+      "witness": {
+        "secret": 1148844
+      },
+      "context": "CUSCO|ticket=98051284|attraction=99|day=252"
+    },
+    {
+      "label": "valida",
+      "public": {
+        "ticket_id": 82437104,
+        "attraction_code": 11,
+        "issue_day": 57,
+        "validity_days": 5,
+        "public_tag": 577065991,
+        "public_key": 1255489993
+      },
+      "witness": {
+        "secret": 5316
+      },
+      "context": "CUSCO|ticket=82437104|attraction=11|day=57"
+    },
+    {
+      "label": "vigencia_fuera_de_rango",
+      "public": {
+        "ticket_id": 1542005,
+        "attraction_code": 88,
+        "issue_day": 252,
+        "validity_days": 11,
+        "public_tag": 11741461,
+        "public_key": 495626476
+      },
+      "witness": {
+        "secret": 942995
+      },
+      "context": "CUSCO|ticket=1542005|attraction=88|day=252"
+    },
+    {
+      "label": "valida",
+      "public": {
+        "ticket_id": 46661847,
+        "attraction_code": 46,
+        "issue_day": 193,
+        "validity_days": 9,
+        "public_tag": 327163559,
+        "public_key": 454481161
+      },
+      "witness": {
+        "secret": 527462
+      },
+      "context": "CUSCO|ticket=46661847|attraction=46|day=193"
+    },
+    {
+      "label": "secreto_incorrecto",
+      "public": {
+        "ticket_id": 45686987,
+        "attraction_code": 12,
+        "issue_day": 286,
+        "validity_days": 9,
+        "public_tag": 321329388,
+        "public_key": 1562220267
+      },
+      "witness": {
+        "secret": 1516477
+      },
+      "context": "CUSCO|ticket=45686987|attraction=12|day=286"
+    },
+    {
+      "label": "vigencia_fuera_de_rango",
+      "public": {
+        "ticket_id": 18909715,
+        "attraction_code": 83,
+        "issue_day": 361,
+        "validity_days": 11,
+        "public_tag": 133333136,
+        "public_key": 1814619043
+      },
+      "witness": {
+        "secret": 959338
+      },
+      "context": "CUSCO|ticket=18909715|attraction=83|day=361"
+    },
+    {
+      "label": "valida",
+      "public": {
+        "ticket_id": 95410328,
+        "attraction_code": 48,
+        "issue_day": 187,
+        "validity_days": 8,
+        "public_tag": 669653345,
+        "public_key": 947723596
+      },
+      "witness": {
+        "secret": 1777954
+      },
+      "context": "CUSCO|ticket=95410328|attraction=48|day=187"
+    },
+    {
+      "label": "valida",
+      "public": {
+        "ticket_id": 78613715,
+        "attraction_code": 71,
+        "issue_day": 256,
+        "validity_days": 2,
+        "public_tag": 551136437,
+        "public_key": 1539435227
+      },
+      "witness": {
+        "secret": 836289
+      },
+      "context": "CUSCO|ticket=78613715|attraction=71|day=256"
+    },
+    {
+      "label": "vigencia_fuera_de_rango",
+      "public": {
+        "ticket_id": 80552816,
+        "attraction_code": 63,
+        "issue_day": 204,
+        "validity_days": 11,
+        "public_tag": 565556312,
+        "public_key": 1508194337
+      },
+      "witness": {
+        "secret": 1683068
+      },
+      "context": "CUSCO|ticket=80552816|attraction=63|day=204"
+    },
+    {
+      "label": "valida",
+      "public": {
+        "ticket_id": 75698816,
+        "attraction_code": 62,
+        "issue_day": 263,
+        "validity_days": 9,
+        "public_tag": 530776699,
+        "public_key": 2061007902
+      },
+      "witness": {
+        "secret": 880733
+      },
+      "context": "CUSCO|ticket=75698816|attraction=62|day=263"
+    },
+    {
+      "label": "valida",
+      "public": {
+        "ticket_id": 30135218,
+        "attraction_code": 99,
+        "issue_day": 67,
+        "validity_days": 1,
+        "public_tag": 212155449,
+        "public_key": 238789608
+      },
+      "witness": {
+        "secret": 1206946
+      },
+      "context": "CUSCO|ticket=30135218|attraction=99|day=67"
+    },
+    {
+      "label": "valida",
+      "public": {
+        "ticket_id": 89990713,
+        "attraction_code": 14,
+        "issue_day": 319,
+        "validity_days": 7,
+        "public_tag": 631036676,
+        "public_key": 1922548018
+      },
+      "witness": {
+        "secret": 1097265
+      },
+      "context": "CUSCO|ticket=89990713|attraction=14|day=319"
+    },
+    {
+      "label": "valida",
+      "public": {
+        "ticket_id": 30726098,
+        "attraction_code": 16,
+        "issue_day": 321,
+        "validity_days": 8,
+        "public_tag": 216098236,
+        "public_key": 2123954803
+      },
+      "witness": {
+        "secret": 1011065
+      },
+      "context": "CUSCO|ticket=30726098|attraction=16|day=321"
+    },
+    {
+      "label": "valida",
+      "public": {
+        "ticket_id": 73233524,
+        "attraction_code": 33,
+        "issue_day": 287,
+        "validity_days": 7,
+        "public_tag": 514137345,
+        "public_key": 707533770
+      },
+      "witness": {
+        "secret": 1498464
+      },
+      "context": "CUSCO|ticket=73233524|attraction=33|day=287"
+    },
+    {
+      "label": "valida",
+      "public": {
+        "ticket_id": 73571251,
+        "attraction_code": 83,
+        "issue_day": 257,
+        "validity_days": 8,
+        "public_tag": 515648289,
+        "public_key": 424856883
+      },
+      "witness": {
+        "secret": 645142
+      },
+      "context": "CUSCO|ticket=73571251|attraction=83|day=257"
+    },
+    {
+      "label": "tag_alterado",
+      "public": {
+        "ticket_id": 58125247,
+        "attraction_code": 26,
+        "issue_day": 151,
+        "validity_days": 5,
+        "public_tag": 407722011,
+        "public_key": 1894571651
+      },
+      "witness": {
+        "secret": 842947
+      },
+      "context": "CUSCO|ticket=58125247|attraction=26|day=151"
+    },
+    {
+      "label": "valida",
+      "public": {
+        "ticket_id": 87998875,
+        "attraction_code": 77,
+        "issue_day": 235,
+        "validity_days": 9,
+        "public_tag": 616310426,
+        "public_key": 900582503
+      },
+      "witness": {
+        "secret": 314246
+      },
+      "context": "CUSCO|ticket=87998875|attraction=77|day=235"
+    },
+    {
+      "label": "valida",
+      "public": {
+        "ticket_id": 26821745,
+        "attraction_code": 34,
+        "issue_day": 355,
+        "validity_days": 8,
+        "public_tag": 188512181,
+        "public_key": 2079716747
+      },
+      "witness": {
+        "secret": 754841
+      },
+      "context": "CUSCO|ticket=26821745|attraction=34|day=355"
+    },
+    {
+      "label": "valida",
+      "public": {
+        "ticket_id": 66727301,
+        "attraction_code": 56,
+        "issue_day": 286,
+        "validity_days": 1,
+        "public_tag": 468703352,
+        "public_key": 1708319465
+      },
+      "witness": {
+        "secret": 1607894
+      },
+      "context": "CUSCO|ticket=66727301|attraction=56|day=286"
+    },
+    {
+      "label": "secreto_incorrecto",
+      "public": {
+        "ticket_id": 61425492,
+        "attraction_code": 13,
+        "issue_day": 225,
+        "validity_days": 9,
+        "public_tag": 430645744,
+        "public_key": 454018256
+      },
+      "witness": {
+        "secret": 664080
+      },
+      "context": "CUSCO|ticket=61425492|attraction=13|day=225"
+    },
+    {
+      "label": "valida",
+      "public": {
+        "ticket_id": 24568399,
+        "attraction_code": 55,
+        "issue_day": 246,
+        "validity_days": 2,
+        "public_tag": 173916143,
+        "public_key": 579180467
+      },
+      "witness": {
+        "secret": 1933513
+      },
+      "context": "CUSCO|ticket=24568399|attraction=55|day=246"
+    },
+    {
+      "label": "valida",
+      "public": {
+        "ticket_id": 66896902,
+        "attraction_code": 48,
+        "issue_day": 50,
+        "validity_days": 4,
+        "public_tag": 470173842,
+        "public_key": 1901042909
+      },
+      "witness": {
+        "secret": 1894282
+      },
+      "context": "CUSCO|ticket=66896902|attraction=48|day=50"
+    },
+    {
+      "label": "secreto_incorrecto",
+      "public": {
+        "ticket_id": 19643930,
+        "attraction_code": 58,
+        "issue_day": 8,
+        "validity_days": 2,
+        "public_tag": 138370868,
+        "public_key": 1649489730
+      },
+      "witness": {
+        "secret": 862583
+      },
+      "context": "CUSCO|ticket=19643930|attraction=58|day=8"
+    }
+  ]
+}

@@ -14,6 +14,7 @@ NO usar estos parámetros para seguridad real.
 from dataclasses import dataclass
 import hashlib
 import secrets
+import struct
 
 # Parámetros pequeños y deliberadamente educativos.
 P = 2_147_483_647
@@ -73,3 +74,19 @@ def simulate(public: int, context: str = "") -> SchnorrProof:
     inv_h_c = pow(h_c, P - 2, P)
     u = (pow(G, z, P) * inv_h_c) % P
     return SchnorrProof(u, c, z)
+
+
+def proof_size_bytes(proof: SchnorrProof) -> int:
+    """
+    Tamano serializado del transcript (tres enteros de 32 bits sin signo).
+
+    Es una cota teorica del prototipo; no incluye cabeceras de formato.
+    """
+    return len(struct.pack(">III", proof.commitment, proof.challenge,
+                           proof.response))
+
+
+def serialize_proof(proof: SchnorrProof) -> bytes:
+    """Serializacion binaria simple de una prueba (12 bytes)."""
+    return struct.pack(">III", proof.commitment, proof.challenge, proof.response)
+
