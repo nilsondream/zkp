@@ -53,12 +53,12 @@ export function TicketVisual({
         <div className="flex items-start justify-between gap-4">
           <div>
             <p className="text-[10px] font-bold uppercase tracking-[0.22em] text-white/75">
-              Boleto turistico · Cusco, Peru
+              Boleto turístico · Cusco, Perú
             </p>
             <p className="mt-1 font-display text-xl font-semibold tracking-tight">
               {typeof pub.attraction_code === "number"
                 ? attractionTitle(pub.attraction_code)
-                : "Atractivo turistico"}
+                : "Atractivo turístico"}
             </p>
           </div>
           <div className="shrink-0 rounded-lg border border-white/35 bg-white/10 px-2.5 py-1.5 text-right">
@@ -92,11 +92,11 @@ export function TicketVisual({
           </div>
           <div>
             <p className="text-[10px] font-bold uppercase tracking-[0.12em] text-muted">
-              Dia de emision
+              Día de emisión
             </p>
             <p className="mt-0.5 font-mono text-sm font-semibold text-ink">
               {typeof pub.issue_day === "number"
-                ? `Dia ${pub.issue_day}`
+                ? `Día ${pub.issue_day}`
                 : "—"}
             </p>
           </div>
@@ -112,7 +112,7 @@ export function TicketVisual({
                   : "text-ink",
               )}
             >
-              {typeof validity === "number" ? `${validity} dias` : "—"}
+              {typeof validity === "number" ? `${validity} días` : "—"}
               {typeof validity === "number" && !validityOk ? (
                 <span className="ml-1 font-sans text-[10px] font-bold uppercase">
                   fuera de rango
@@ -124,12 +124,12 @@ export function TicketVisual({
 
         <div className="mt-4 rounded-xl border border-line bg-paper/70 px-3.5 py-3">
           <p className="text-[10px] font-bold uppercase tracking-[0.14em] text-muted">
-            Datos publicos que acompanan la prueba
+            Datos públicos que acompañan la prueba
           </p>
           <div className="mt-2 space-y-2">
             <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-0.5">
               <span className="text-xs font-semibold text-ink-soft">
-                Tag publico{" "}
+                Tag público{" "}
                 <span className="font-normal text-muted">
                   (etiqueta del boleto)
                 </span>
@@ -145,7 +145,7 @@ export function TicketVisual({
             ) : null}
             <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-0.5">
               <span className="text-xs font-semibold text-ink-soft">
-                Clave publica{" "}
+                Clave pública{" "}
                 <span className="font-normal text-muted">h = g^secret mod p</span>
               </span>
               <span className="break-all font-mono text-xs text-ink">
@@ -204,7 +204,7 @@ export function TicketVisual({
               {context ? truncateMiddle(context, 42) : "CUSCO · ZK · GRUPO 8"}
             </p>
             <p className="mt-0.5 text-[11px] text-ink-soft">
-              {footerNote ?? "Prototipo educativo · sin validez real"}
+              {footerNote ?? "Demo educativa · sin validez real"}
             </p>
           </div>
           <div

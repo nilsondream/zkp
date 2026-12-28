@@ -79,8 +79,8 @@ export const PRESETS: Preset[] = [
   },
   {
     id: "vigencia_11",
-    label: "Vigencia 11 días",
-    hint: "La etiqueta se recalcula, pero falla la restricción de rango.",
+    label: "Vigencia fuera de rango (11 días)",
+    hint: "La etiqueta se recalcula, pero falla la restricción de rango (1..10).",
     tone: "bad",
     apply: (form) => ({
       ...form,
@@ -97,8 +97,8 @@ export const PRESETS: Preset[] = [
   },
   {
     id: "tag_alterado",
-    label: "Tag alterado",
-    hint: "El tag público no corresponde al secreto presentado.",
+    label: "Etiqueta alterada",
+    hint: "La etiqueta pública no corresponde al secreto presentado.",
     tone: "bad",
     apply: (form) => ({
       ...form,

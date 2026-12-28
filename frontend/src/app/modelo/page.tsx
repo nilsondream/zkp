@@ -5,7 +5,6 @@ import {
   Callout,
   Card,
   Container,
-  EducationalWarning,
   Eyebrow,
   Mono,
   PageIntro,
@@ -85,7 +84,7 @@ export default function ModeloPage() {
         </div>
       </PageIntro>
 
-      <Container className="py-10 sm:py-12">
+      <Container className="py-8 sm:py-10">
         <div className="grid gap-3 sm:grid-cols-4">
           <StatCard label="Campo finito" value="2³¹ − 1" hint="primo de Mersenne · p = 2 147 483 647" tone="andes" />
           <StatCard label="Restricciones Python" value="13" hint="52 coeficientes no nulos" />
@@ -275,7 +274,7 @@ export default function ModeloPage() {
             </div>
             <Callout tone="warn" className="mt-4" title="Parámetros deliberadamente pequeños">
               Q = p − 1 no es primo y no se garantiza el orden del subgrupo
-              generado por g = 5. Esto es aceptable solo como prototipo
+              generado por g = 5. Esto es aceptable solo en este contexto
               docente; un sistema real usaría un grupo de orden primo grande.
             </Callout>
           </div>
@@ -292,7 +291,7 @@ export default function ModeloPage() {
                 La propiedad de honestidad verificadora de conocimiento cero
                 (HVZK) dice que, sin conocer el secreto, se puede simular un
                 transcript que un verificador aceptaría si el reto se fijara de
-                antemano. El prototipo lo demuestra así:
+                antemano. Aquí se demuestra así:
               </p>
               <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-[13px] leading-relaxed text-ink-soft">
                 <li>
@@ -402,7 +401,7 @@ export default function ModeloPage() {
           <SectionHeading
             eyebrow="Limitaciones"
             title="Qué NO promete este modelo"
-            description="Declararlas es parte del diseño: el prototipo sirve para aprender cómo se construye y verifica un circuito, no para desplegarse en taquillas reales."
+            description="Declararlas es parte del diseño: este proyecto sirve para aprender cómo se construye y verifica un circuito, no para desplegarse en taquillas reales."
           />
           <div className="mt-5 grid gap-3 sm:grid-cols-2">
             {[
@@ -411,7 +410,7 @@ export default function ModeloPage() {
               ["Ceremonia local", "La clave de prueba Groth16 se genera localmente sin ceremonia multi-partícipe; no hay seguridad de producción."],
               ["Sin identidad ni revocación", "El circuito no modela quién es el titular ni una lista de boletos revocados; solo autenticidad y vigencia."],
               ["Simulación en servidor", "En la interfaz web, prover y verificador se simulan en el mismo backend local: el secreto viaja en la solicitud para construir el witness, aunque no se registra ni se persiste. La prueba Schnorr no lo contiene; la traza R1CS didáctica se enmascara en la interfaz."],
-              ["Solo Cusco / un atractivo por boleto", "El prototipo valida un boleto con un código de atractivo; no modela circuitos multi-atractivo ni precios."],
+              ["Solo Cusco / un atractivo por boleto", "El modelo valida un boleto con un código de atractivo; no modela circuitos multi-atractivo ni precios."],
             ].map(([title, text]) => (
               <div key={title} className="rounded-2xl border border-line bg-card px-4 py-3.5 shadow-card">
                 <p className="text-sm font-bold text-ink">{title}</p>
@@ -419,7 +418,6 @@ export default function ModeloPage() {
               </div>
             ))}
           </div>
-          <EducationalWarning className="mt-5" />
         </section>
       </Container>
     </>

@@ -1,265 +1,183 @@
-"use client";
-
-import { useState } from "react";
 import Link from "next/link";
 import {
-  Activity,
-  ArrowRight,
-  CheckCircle2,
-  Cpu,
-  Fingerprint,
-  FlaskConical,
-  KeyRound,
-  Play,
-  ShieldCheck,
-  XCircle,
-} from "lucide-react";
-import { Card, Container, btnPrimary, btnSecondary } from "@/components/ui";
-import { cx } from "@/lib/format";
-
-type ScenarioId = "valid" | "bad_secret" | "bad_range";
-
-const SCENARIOS: Record<
-  ScenarioId,
-  {
-    label: string;
-    validityDays: number;
-    secretOk: boolean;
-    r1csOk: boolean;
-    schnorrOk: boolean;
-    reason: string;
-  }
-> = {
-  valid: {
-    label: "Boleto válido (10 días)",
-    validityDays: 10,
-    secretOk: true,
-    r1csOk: true,
-    schnorrOk: true,
-    reason: "Circuito R1CS satisfecho (13/13) y prueba Schnorr válida. Acceso concedido sin revelar x.",
-  },
-  bad_secret: {
-    label: "Secreto incorrecto",
-    validityDays: 10,
-    secretOk: false,
-    r1csOk: false,
-    schnorrOk: false,
-    reason: "El tag público no coincide con el secreto x. El circuito R1CS falla en la etiqueta lineal.",
-  },
-  bad_range: {
-    label: "Vigencia fuera de rango (15 días)",
-    validityDays: 15,
-    secretOk: true,
-    r1csOk: false,
-    schnorrOk: false,
-    reason: "La vigencia (15 días) supera el máximo permitido (1–10 días). Falla la restricción de rango.",
-  },
-};
+  ArrowRightIcon,
+  BookIcon,
+  CircuitIcon,
+  FingerprintIcon,
+  FlaskIcon,
+  ShieldCheckIcon,
+  TicketIcon,
+} from "@/components/Icons";
+import {
+  Card,
+  Container,
+  Eyebrow,
+  btnPrimary,
+  btnSecondary,
+} from "@/components/ui";
 
 const STEPS = [
   {
-    id: 0,
-    icon: KeyRound,
-    title: "1. Secreto y Witness",
-    detail: "El titular usa su secreto x (privado) y los datos del boleto para armar el witness.",
+    n: "1",
+    icon: TicketIcon,
+    title: "Datos del boleto",
+    detail:
+      "El titular tiene un secreto (witness) y datos públicos: número, atractivo, día, vigencia, etiqueta y clave.",
   },
   {
-    id: 1,
-    icon: Cpu,
-    title: "2. Circuito R1CS",
-    detail: "13 restricciones verifican la etiqueta lineal y que la vigencia esté entre 1 y 10 días.",
+    n: "2",
+    icon: CircuitIcon,
+    title: "Circuito R1CS",
+    detail:
+      "13 restricciones comprueban que la etiqueta corresponde al secreto y que la vigencia está entre 1 y 10 días.",
   },
   {
-    id: 2,
-    icon: Fingerprint,
-    title: "3. Prueba Schnorr",
-    detail: "Si el circuito pasa, se genera (u, c, z) en 12 bytes con Fiat–Shamir sin exponer x.",
+    n: "3",
+    icon: FingerprintIcon,
+    title: "Prueba Schnorr",
+    detail:
+      "Si el circuito se cumple, se genera una prueba de 12 bytes (u, c, z) que no revela el secreto.",
   },
   {
-    id: 3,
-    icon: ShieldCheck,
-    title: "4. Verificación",
-    detail: "El verificador comprueba g^z = u·h^c usando solo datos públicos y la prueba.",
+    n: "4",
+    icon: ShieldCheckIcon,
+    title: "Decisión",
+    detail:
+      "El verificador acepta o rechaza usando solo los datos públicos y la prueba. El secreto nunca sale del titular.",
   },
 ];
 
+const ACCESS = [
+  {
+    href: "/validar",
+    icon: ShieldCheckIcon,
+    title: "Validar boleto",
+    detail:
+      "Elige un caso, pulsa Validar y observa el veredicto, la prueba y las restricciones.",
+  },
+  {
+    href: "/casos",
+    icon: FlaskIcon,
+    title: "Casos adversos",
+    detail:
+      "Cinco intentos de fraude ejecutados en vivo contra la API real.",
+  },
+  {
+    href: "/modelo",
+    icon: BookIcon,
+    title: "Cómo funciona",
+    detail:
+      "Reglas, señales, las 13 restricciones y el protocolo Schnorr explicados.",
+  },
+];
+
+const EVIDENCE = [
+  { href: "/lote", label: "Lote JSON" },
+  { href: "/benchmark", label: "Experimentos E1–E4" },
+  { href: "/circom", label: "Circom + Groth16" },
+  { href: "/r1cs", label: "Inspector R1CS" },
+  { href: "/acerca", label: "Acerca del proyecto" },
+];
+
 export default function HomePage() {
-  const [scenarioId, setScenarioId] = useState<ScenarioId>("valid");
-  const [activeStep, setActiveStep] = useState<number>(3);
-
-  const scenario = SCENARIOS[scenarioId];
-  const passed = scenario.r1csOk && scenario.schnorrOk;
-
   return (
-    <Container className="space-y-8">
-      <header className="flex flex-col justify-between gap-4 border-b border-line pb-6 sm:flex-row sm:items-end">
-        <div className="space-y-2">
-          <h1 className="text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
-            Validación privada de boletos (ZKP)
-          </h1>
-          <p className="max-w-xl text-sm text-ink-soft">
-            Demostración interactiva: prueba que un boleto del Cusco es auténtico
-            y vigente sin revelar el secreto del titular.
-          </p>
-        </div>
-        <div className="flex shrink-0 gap-2.5">
+    <Container className="space-y-10 py-8 sm:py-10">
+      <header className="max-w-3xl">
+        <Eyebrow>Algoritmos Avanzados · Grupo 8 · UNSAAC</Eyebrow>
+        <h1 className="mt-3 font-display text-3xl font-semibold leading-tight tracking-tight text-ink sm:text-4xl">
+          Demuestra que un boleto es válido{" "}
+          <span className="text-andes">sin revelar tu secreto</span>
+        </h1>
+        <p className="mt-3 max-w-2xl text-base leading-relaxed text-ink-soft">
+          Demostración educativa de circuitos aritméticos y pruebas de
+          conocimiento cero aplicada a boletos turísticos del Cusco. Todo lo que
+          ves en la interfaz lo calcula la API local en el momento.
+        </p>
+        <div className="mt-5 flex flex-wrap items-center gap-3">
           <Link href="/validar" className={btnPrimary}>
-            Validador completo
-            <ArrowRight className="h-4 w-4" />
+            <ShieldCheckIcon className="h-4 w-4" />
+            Probar un boleto
+            <ArrowRightIcon className="h-4 w-4" />
+          </Link>
+          <Link href="/casos" className={btnSecondary}>
+            <FlaskIcon className="h-4 w-4" />
+            Ver casos adversos
           </Link>
         </div>
       </header>
 
-      <section className="space-y-4">
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <div className="flex flex-wrap gap-2">
-            {(Object.keys(SCENARIOS) as ScenarioId[]).map((id) => (
-              <button
-                key={id}
-                type="button"
-                onClick={() => {
-                  setScenarioId(id);
-                  setActiveStep(3);
-                }}
-                className={cx(
-                  "rounded-lg border px-3 py-1.5 text-xs font-medium transition",
-                  scenarioId === id
-                    ? "border-andes bg-andes-soft text-andes"
-                    : "border-line bg-card text-ink-soft hover:border-line-strong hover:text-ink",
-                )}
-              >
-                {SCENARIOS[id].label}
-              </button>
-            ))}
-          </div>
-
-          <button
-            type="button"
-            onClick={() => setActiveStep((prev) => (prev + 1) % STEPS.length)}
-            className={btnSecondary}
-          >
-            <Play className="h-3.5 w-3.5" />
-            Siguiente paso
-          </button>
+      <section>
+        <div className="flex items-baseline justify-between gap-3">
+          <h2 className="font-display text-2xl text-ink">Cómo funciona</h2>
+          <span className="text-xs text-muted">Cuatro pasos</span>
         </div>
-
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        <ol className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {STEPS.map((step) => {
             const Icon = step.icon;
-            const isCurrent = activeStep === step.id;
-            const isDone = activeStep >= step.id;
-            const stepFailed =
-              (step.id === 1 && !scenario.r1csOk && isDone) ||
-              (step.id >= 2 && !passed && isDone);
-
             return (
-              <button
-                key={step.id}
-                type="button"
-                onClick={() => setActiveStep(step.id)}
-                className="text-left"
-              >
-                <Card
-                  className={cx(
-                    "h-full p-4 transition",
-                    isCurrent && "border-andes ring-1 ring-andes/30",
-                    stepFailed && isCurrent && "border-bad ring-1 ring-bad/30",
-                  )}
-                >
-                  <div className="mb-3 flex items-center justify-between">
-                    <div
-                      className={cx(
-                        "flex h-8 w-8 items-center justify-center rounded-lg",
-                        stepFailed
-                          ? "bg-bad-soft text-bad"
-                          : isDone
-                            ? "bg-andes-soft text-andes"
-                            : "bg-paper-deep text-muted",
-                      )}
-                    >
-                      <Icon className="h-4 w-4" />
-                    </div>
-                    {isDone ? (
-                      stepFailed ? (
-                        <XCircle className="h-4 w-4 text-bad" />
-                      ) : (
-                        <CheckCircle2 className="h-4 w-4 text-ok" />
-                      )
-                    ) : null}
+              <li key={step.n}>
+                <Card className="h-full p-4">
+                  <div className="flex items-center justify-between">
+                    <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-andes-soft text-andes">
+                      <Icon className="h-5 w-5" />
+                    </span>
+                    <span className="font-display text-2xl font-semibold leading-none text-line-strong">
+                      {step.n}
+                    </span>
                   </div>
-                  <h2 className="text-sm font-semibold text-ink">
+                  <h3 className="mt-3 font-display text-lg leading-tight text-ink">
                     {step.title}
-                  </h2>
-                  <p className="mt-1 text-xs leading-relaxed text-ink-soft">
+                  </h3>
+                  <p className="mt-1 text-[13px] leading-relaxed text-ink-soft">
                     {step.detail}
                   </p>
                 </Card>
-              </button>
+              </li>
+            );
+          })}
+        </ol>
+      </section>
+
+      <section>
+        <h2 className="font-display text-2xl text-ink">Recorre la demo</h2>
+        <div className="mt-4 grid gap-3 md:grid-cols-3">
+          {ACCESS.map((item) => {
+            const Icon = item.icon;
+            return (
+              <Link key={item.href} href={item.href} className="group block">
+                <Card className="h-full p-5 transition group-hover:border-andes/50 group-hover:shadow-float">
+                  <p className="flex items-center justify-between gap-2 font-display text-lg font-semibold text-ink group-hover:text-andes">
+                    <span className="flex items-center gap-2">
+                      <Icon className="h-5 w-5 text-andes" />
+                      {item.title}
+                    </span>
+                    <ArrowRightIcon className="h-4 w-4 text-muted transition group-hover:translate-x-0.5 group-hover:text-andes" />
+                  </p>
+                  <p className="mt-2 text-sm leading-relaxed text-ink-soft">
+                    {item.detail}
+                  </p>
+                </Card>
+              </Link>
             );
           })}
         </div>
-
-        <Card
-          className={cx(
-            "flex flex-col justify-between gap-3 p-4 sm:flex-row sm:items-center",
-            passed ? "border-ok/30 bg-ok-soft/40" : "border-bad/30 bg-bad-soft/40",
-          )}
-        >
-          <div className="flex items-start gap-3">
-            {passed ? (
-              <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-ok" />
-            ) : (
-              <XCircle className="mt-0.5 h-5 w-5 shrink-0 text-bad" />
-            )}
-            <div>
-              <p className="text-sm font-semibold text-ink">
-                {passed ? "Boleto aceptado" : "Boleto rechazado"}
-              </p>
-              <p className="text-xs text-ink-soft">{scenario.reason}</p>
-            </div>
-          </div>
-          <span className="shrink-0 font-mono text-xs text-muted">
-            Vigencia: {scenario.validityDays}d · Prueba: 12 bytes
-          </span>
-        </Card>
       </section>
 
-      <section className="grid gap-3 sm:grid-cols-3">
-        <Link href="/casos" className="group block">
-          <Card className="p-4 transition hover:border-andes/40">
-            <div className="flex items-center gap-2.5 text-sm font-semibold text-ink group-hover:text-andes">
-              <FlaskConical className="h-4 w-4 text-andes" />
-              Casos adversos
-            </div>
-            <p className="mt-1 text-xs text-ink-soft">
-              Prueba 5 ataques reales contra la API.
-            </p>
-          </Card>
-        </Link>
-
-        <Link href="/r1cs" className="group block">
-          <Card className="p-4 transition hover:border-andes/40">
-            <div className="flex items-center gap-2.5 text-sm font-semibold text-ink group-hover:text-andes">
-              <Cpu className="h-4 w-4 text-andes" />
-              Inspector R1CS
-            </div>
-            <p className="mt-1 text-xs text-ink-soft">
-              Revisa las 13 restricciones fila por fila.
-            </p>
-          </Card>
-        </Link>
-
-        <Link href="/benchmark" className="group block">
-          <Card className="p-4 transition hover:border-andes/40">
-            <div className="flex items-center gap-2.5 text-sm font-semibold text-ink group-hover:text-andes">
-              <Activity className="h-4 w-4 text-andes" />
-              Experimentos E1–E4
-            </div>
-            <p className="mt-1 text-xs text-ink-soft">
-              Tiempos, equivalencia y detección.
-            </p>
-          </Card>
-        </Link>
+      <section className="rounded-2xl border border-line bg-card px-4 py-3.5 shadow-card">
+        <p className="text-xs font-bold uppercase tracking-[0.12em] text-muted">
+          Evidencia y respaldo
+        </p>
+        <div className="mt-2 flex flex-wrap gap-2">
+          {EVIDENCE.map((item) => (
+            <Link
+              key={item.href}
+              href={item.href}
+              className="rounded-full border border-line bg-paper px-3 py-1.5 text-xs font-semibold text-ink-soft transition hover:border-andes/50 hover:text-andes"
+            >
+              {item.label}
+            </Link>
+          ))}
+        </div>
       </section>
     </Container>
   );

@@ -13,7 +13,6 @@ import {
   Card,
   CheckDot,
   Container,
-  EducationalWarning,
   Eyebrow,
   PageIntro,
   Spinner,
@@ -150,9 +149,9 @@ export default function LotePage() {
 
       <Container className="py-8 sm:py-10">
         <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,390px)_minmax(0,1fr)]">
-          <div className="space-y-4">
+          <div className="flex flex-col gap-4">
             <Card className="p-5">
-              <Eyebrow>1 · Archivo de entrada</Eyebrow>
+              <Eyebrow tone="terra">Opción manual</Eyebrow>
               <h2 className="mt-1 font-display text-2xl text-ink">
                 Sube tu lote JSON
               </h2>
@@ -290,10 +289,10 @@ export default function LotePage() {
               </p>
             </Card>
 
-            <Card className="p-5">
-              <Eyebrow tone="terra">Generador de ejemplo</Eyebrow>
+            <Card className="order-first p-5">
+              <Eyebrow>Opción rápida</Eyebrow>
               <h2 className="mt-1 font-display text-2xl text-ink">
-                Dataset reproducible
+                Genera un lote de ejemplo
               </h2>
               <p className="mt-1.5 text-xs leading-relaxed text-ink-soft">
                 Genera un lote con semilla fija, descárgalo para inspeccionarlo
@@ -563,7 +562,7 @@ export default function LotePage() {
                     <code className="font-mono">public</code> y{" "}
                     <code className="font-mono">witness.secret</code>.
                   </p>
-                  <pre className="mt-4 overflow-x-auto rounded-2xl border border-line bg-[#141c26] px-4 py-4 font-mono text-[11px] leading-relaxed text-[#d8e2ea]">
+                  <pre className="mt-4 overflow-x-auto rounded-2xl border border-line bg-paper-deep px-4 py-4 font-mono text-[11px] leading-relaxed text-ink">
 {`{
   "field": 2147483647,
   "count": 2,
@@ -634,8 +633,6 @@ export default function LotePage() {
                 </div>
               </Card>
             )}
-
-            <EducationalWarning />
           </div>
         </div>
       </Container>

@@ -64,12 +64,12 @@ export function PipelineSteps({
   }> = [
     {
       n: 1,
-      title: "Circuito aritmetico",
-      status: circuitOk ? "Valido" : "Invalido",
+      title: "Circuito aritmético",
+      status: circuitOk ? "Válido" : "Inválido",
       detail: circuitOk
         ? algorithm === "r1cs"
           ? "13 restricciones satisfechas"
-          : "Evaluacion directa O(1)"
+          : "Evaluación directa O(1)"
         : failedRows.length
           ? `Falla: ${failedRows.join(", ")}`
           : "No satisface las restricciones",
@@ -80,7 +80,7 @@ export function PipelineSteps({
       title: "Prueba Schnorr",
       status: !proofGenerated ? "No generada" : proofOk ? "Verifica" : "No verifica",
       detail: !proofGenerated
-        ? "El circuito invalido detiene el flujo"
+        ? "El circuito inválido detiene el flujo"
         : `Fiat–Shamir · ${proofSize} bytes`,
       state: proofState,
     },
@@ -89,24 +89,24 @@ export function PipelineSteps({
       title: "Simulador HVZK",
       status: !simulatedGenerated
         ? withSimulation
-          ? "No generado"
-          : "Omitido"
+          ? "No generada"
+          : "Omitida"
         : simulatedOk
           ? "Transcript aceptado"
           : "No aceptado",
       detail: !simulatedGenerated
         ? withSimulation
-          ? "Sin circuito valido no hay simulacion"
-          : "Simulacion desactivada"
-        : "Evidencia pedagogica: sin secreto",
+          ? "Sin circuito válido no hay simulación"
+          : "Simulación desactivada"
+        : "Evidencia pedagógica: sin secreto",
       state: simState,
     },
     {
       n: 4,
-      title: "Decision del control",
+      title: "Decisión del control",
       status: accepted ? "ACEPTAR" : "RECHAZAR",
       detail: accepted
-        ? "Circuito valido + prueba valida"
+        ? "Circuito válido + prueba válida"
         : "Basta un fallo para rechazar",
       state: accepted ? "ok" : "bad",
     },

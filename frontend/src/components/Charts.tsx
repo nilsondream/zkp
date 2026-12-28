@@ -132,8 +132,8 @@ export function LineChart({
           y={MARGIN.top}
           width={plotW}
           height={plotH}
-          fill="#fffdf8"
-          stroke="#e7dac6"
+          fill="#ffffff"
+          stroke="#e2e8f0"
         />
         {ticks.map((tick) => {
           const y = MARGIN.top + plotH * (1 - tick.t);
@@ -144,7 +144,7 @@ export function LineChart({
                 x2={MARGIN.left + plotW}
                 y1={y}
                 y2={y}
-                stroke="#e7dac6"
+                stroke="#e2e8f0"
                 strokeDasharray={tick.t === 0 ? undefined : "3 4"}
               />
               <text
@@ -152,7 +152,7 @@ export function LineChart({
                 y={y + 4}
                 textAnchor="end"
                 fontSize="10.5"
-                fill="#6d7584"
+                fill="#64748b"
               >
                 {tick.label}
               </text>
@@ -166,7 +166,7 @@ export function LineChart({
             y={MARGIN.top + plotH + 18}
             textAnchor="middle"
             fontSize="10.5"
-            fill="#6d7584"
+            fill="#64748b"
           >
             {x.toLocaleString("es-PE")}
           </text>
@@ -178,7 +178,7 @@ export function LineChart({
             textAnchor="middle"
             fontSize="11"
             fontWeight="600"
-            fill="#475063"
+            fill="#334155"
           >
             {xLabel}
           </text>
@@ -210,7 +210,7 @@ export function LineChart({
                   cx={point.px}
                   cy={point.py}
                   r="4"
-                  fill="#fffdf8"
+                  fill="#ffffff"
                   stroke={item.color}
                   strokeWidth="2.2"
                 >
@@ -312,8 +312,8 @@ export function BarChart({
           y={MARGIN.top}
           width={plotW}
           height={plotH}
-          fill="#fffdf8"
-          stroke="#e7dac6"
+          fill="#ffffff"
+          stroke="#e2e8f0"
         />
         {ticks.map((tick) => {
           const y = MARGIN.top + plotH * (1 - tick.t);
@@ -324,7 +324,7 @@ export function BarChart({
                 x2={MARGIN.left + plotW}
                 y1={y}
                 y2={y}
-                stroke="#e7dac6"
+                stroke="#e2e8f0"
                 strokeDasharray={tick.t === 0 ? undefined : "3 4"}
               />
               <text
@@ -332,7 +332,7 @@ export function BarChart({
                 y={y + 4}
                 textAnchor="end"
                 fontSize="10.5"
-                fill="#6d7584"
+                fill="#64748b"
               >
                 {tick.label}
               </text>
@@ -371,7 +371,7 @@ export function BarChart({
                       y={Math.max(MARGIN.top + 9, yTop - 5)}
                       textAnchor="middle"
                       fontSize="9.5"
-                      fill="#475063"
+                      fill="#334155"
                     >
                       {formatValue(value)}
                     </text>
@@ -383,7 +383,7 @@ export function BarChart({
                 y={MARGIN.top + plotH + 18}
                 textAnchor="middle"
                 fontSize="10.5"
-                fill="#6d7584"
+                fill="#64748b"
               >
                 {group.label}
               </text>
@@ -397,7 +397,7 @@ export function BarChart({
             textAnchor="middle"
             fontSize="11"
             fontWeight="600"
-            fill="#475063"
+            fill="#334155"
           >
             {xLabel}
           </text>

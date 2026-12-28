@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { AlertIcon, CheckIcon, ShieldCheckIcon } from "./Icons";
+import { AlertIcon, CheckIcon, ChevronDownIcon, ShieldCheckIcon } from "./Icons";
 import { cx } from "@/lib/format";
 
 export const btnPrimary =
@@ -25,7 +25,7 @@ export function Container({
   className?: string;
 }) {
   return (
-    <div className={cx("mx-auto w-full px-4 sm:px-6", className)}>
+    <div className={cx("mx-auto w-full max-w-6xl px-4 sm:px-6", className)}>
       {children}
     </div>
   );
@@ -126,7 +126,7 @@ export function PageIntro({
   children?: ReactNode;
 }) {
   return (
-    <Container className="mb-6 border-b border-line pb-5">
+    <Container className="border-b border-line pb-5">
       <div className="max-w-3xl space-y-2">
         {eyebrow ? (
           <p className="text-[11px] font-semibold uppercase tracking-wider text-andes">
@@ -264,16 +264,6 @@ export function Callout({
   );
 }
 
-export function EducationalWarning({ className }: { className?: string }) {
-  return (
-    <Callout tone="warn" title="Prototipo academico, no produccion" className={className}>
-      Los parametros Schnorr son deliberadamente pequenos, la etiqueta
-      algebraica es lineal y la ceremonia Groth16 es local. <strong>No usar
-      este sistema para boletos reales ni para proteger informacion real.</strong>
-    </Callout>
-  );
-}
-
 export function Spinner({ className }: { className?: string }) {
   return (
     <svg
@@ -311,6 +301,45 @@ export function Mono({ children, className }: { children: ReactNode; className?:
     >
       {children}
     </code>
+  );
+}
+
+export function Disclosure({
+  title,
+  summary,
+  children,
+  defaultOpen = false,
+  className,
+}: {
+  title: ReactNode;
+  summary?: ReactNode;
+  children: ReactNode;
+  defaultOpen?: boolean;
+  className?: string;
+}) {
+  return (
+    <details
+      open={defaultOpen}
+      className={cx(
+        "group rounded-2xl border border-line bg-card shadow-card",
+        className,
+      )}
+    >
+      <summary className="flex cursor-pointer list-none items-center justify-between gap-3 rounded-2xl px-4 py-3.5 transition hover:bg-paper-deep/50 [&::-webkit-details-marker]:hidden">
+        <span className="min-w-0">
+          <span className="block font-display text-lg leading-tight text-ink">
+            {title}
+          </span>
+          {summary ? (
+            <span className="mt-0.5 block text-xs text-ink-soft">{summary}</span>
+          ) : null}
+        </span>
+        <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-line text-ink-soft transition group-open:rotate-180">
+          <ChevronDownIcon className="h-4 w-4" />
+        </span>
+      </summary>
+      <div className="border-t border-line px-4 py-4">{children}</div>
+    </details>
   );
 }
 

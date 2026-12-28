@@ -20,7 +20,6 @@ import {
   Card,
   CheckDot,
   Container,
-  EducationalWarning,
   Eyebrow,
   PageIntro,
   SectionHeading,
@@ -379,8 +378,6 @@ export default function R1csPage() {
                 </p>
               </Card>
             )}
-
-            <EducationalWarning />
           </div>
         </div>
       </Container>

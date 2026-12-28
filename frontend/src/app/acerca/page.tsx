@@ -4,7 +4,6 @@ import {
   Callout,
   Card,
   Container,
-  EducationalWarning,
   Eyebrow,
   Mono,
   PageIntro,
@@ -12,7 +11,6 @@ import {
   StatCard,
 } from "@/components/ui";
 import {
-  BookIcon,
   CircuitIcon,
   CodeIcon,
   FlaskIcon,
@@ -40,12 +38,12 @@ const ENDPOINTS = [
 ];
 
 const PAGES = [
-  ["/", "Inicio", "Resumen del flujo, ecuaciones y accesos al laboratorio."],
-  ["/validar", "Validación", "Formulario interactivo con presets, vista previa, pipeline y evidencia."],
+  ["/", "Inicio", "Portada: qué resuelve, cómo funciona en 4 pasos y accesos a la demo."],
+  ["/validar", "Validación", "Elige un caso, valida y ve el veredicto; el detalle técnico se despliega a demanda."],
   ["/casos", "Casos adversos", "Los cinco casos ejecutados en vivo, con detalle del caso seleccionado."],
   ["/r1cs", "Inspector R1CS", "Matriz evaluada, asignación de señales y witness enmascarado."],
   ["/modelo", "Modelo", "Reglas, señales, 13 restricciones, Schnorr, Circom y limitaciones."],
-  ["/lote", "Lote", "Carga de JSON, ejemplo descargable y resumen por instancia."],
+  ["/lote", "Lote", "Generador y carga de JSON con resumen por instancia."],
   ["/benchmark", "Experimentos", "Línea base y ejecución en vivo de E1–E4 con gráficos SVG."],
   ["/circom", "Circom", "Artefactos Groth16, código fuente y verificación con snarkjs."],
   ["/acerca", "Acerca", "Esta página: alcance, arquitectura, API y honestidad académica."],
@@ -55,7 +53,7 @@ export default function AcercaPage() {
   return (
     <>
       <PageIntro
-        eyebrow="Acerca del prototipo"
+        eyebrow="Acerca del proyecto"
         title={
           <>
             Un puente entre la teoría ZK y una{" "}
@@ -82,7 +80,7 @@ export default function AcercaPage() {
             <ul className="mt-3 space-y-2 text-sm leading-relaxed text-ink-soft">
               <li className="flex gap-2">
                 <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-ok" />
-                Un prototipo funcional de circuitos aritméticos: la etiqueta
+                Una implementación funcional de circuitos aritméticos: la etiqueta
                 lineal y la vigencia 1..10 se comprueban con 13 restricciones
                 R1CS y con una evaluación directa equivalente.
               </li>
@@ -225,7 +223,7 @@ export default function AcercaPage() {
           <div>
             <Eyebrow>Ejecución local</Eyebrow>
             <h2 className="mt-1.5 font-display text-3xl leading-tight text-ink">
-              Cómo se levanta el prototipo
+              Cómo se levanta el proyecto
             </h2>
             <p className="mt-2 text-sm leading-relaxed text-ink-soft">
               La defensa está pensada para ejecutarse en local. Los scripts de
@@ -237,7 +235,7 @@ export default function AcercaPage() {
                 <p className="text-[11px] font-bold uppercase tracking-[0.12em] text-andes">
                   Desarrollo (turbopack + uvicorn --reload)
                 </p>
-                <pre className="mt-2 overflow-x-auto rounded-xl bg-[#141c26] px-3.5 py-3 font-mono text-[11px] leading-relaxed text-[#d8e2ea]">
+                <pre className="mt-2 overflow-x-auto rounded-xl bg-paper-deep px-3.5 py-3 font-mono text-[11px] leading-relaxed text-ink">
 {`cd zkp
 powershell -ExecutionPolicy Bypass -File .\\run-dev.ps1`}
                 </pre>
@@ -246,7 +244,7 @@ powershell -ExecutionPolicy Bypass -File .\\run-dev.ps1`}
                 <p className="text-[11px] font-bold uppercase tracking-[0.12em] text-terra-dark">
                   Producción local (next build + next start)
                 </p>
-                <pre className="mt-2 overflow-x-auto rounded-xl bg-[#141c26] px-3.5 py-3 font-mono text-[11px] leading-relaxed text-[#d8e2ea]">
+                <pre className="mt-2 overflow-x-auto rounded-xl bg-paper-deep px-3.5 py-3 font-mono text-[11px] leading-relaxed text-ink">
 {`cd zkp
 powershell -ExecutionPolicy Bypass -File .\\run-prod.ps1`}
                 </pre>
@@ -255,7 +253,7 @@ powershell -ExecutionPolicy Bypass -File .\\run-prod.ps1`}
                 <p className="text-[11px] font-bold uppercase tracking-[0.12em] text-ink-soft">
                   Pruebas (núcleo + API + integración Circom)
                 </p>
-                <pre className="mt-2 overflow-x-auto rounded-xl bg-[#141c26] px-3.5 py-3 font-mono text-[11px] leading-relaxed text-[#d8e2ea]">
+                <pre className="mt-2 overflow-x-auto rounded-xl bg-paper-deep px-3.5 py-3 font-mono text-[11px] leading-relaxed text-ink">
 {`cd zkp/backend
 $env:RUN_CIRCOM="1"
 python -m unittest discover -s tests -v`}
@@ -364,7 +362,7 @@ python -m unittest discover -s tests -v`}
           <SectionHeading
             eyebrow="Evidencia y honestidad académica"
             title="Lo que se afirma está respaldado por código y ejecución"
-            description="Este prototipo se construyó sin inventar resultados: los números de la interfaz provienen de la API y del CSV experimental versionado. Lo que no está implementado se declara como limitación."
+            description="Este proyecto se construyó sin inventar resultados: los números de la interfaz provienen de la API y del CSV experimental versionado. Lo que no está implementado se declara como limitación."
           />
           <div className="mt-5 grid gap-4 lg:grid-cols-2">
             <Card className="p-5">
@@ -445,7 +443,7 @@ python -m unittest discover -s tests -v`}
                   <span>
                     Los archivos de lote se leen en memoria con un tope de 5 MB
                     y no se guardan. No hay autenticación ni datos personales:
-                    no uses información real en este prototipo.
+                    no uses información real en esta demo.
                   </span>
                 </li>
                 <li className="flex gap-2">

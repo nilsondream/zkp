@@ -21,7 +21,7 @@ import {
   Callout,
   Card,
   Container,
-  EducationalWarning,
+  Disclosure,
   Eyebrow,
   PageIntro,
   SectionHeading,
@@ -40,8 +40,8 @@ import {
 } from "@/components/Icons";
 
 const ANDES = "#0d6b62";
-const TERRA = "#bd5631";
-const GOLD = "#c39135";
+const TERRA = "#c2410c";
+const GOLD = "#b45309";
 
 function fmtAxisMs(value: number): string {
   if (value >= 100) return value.toFixed(0);
@@ -305,13 +305,13 @@ export default function BenchmarkPage() {
             </div>
           </Card>
 
-          <Card className="p-5">
-            <Eyebrow tone="terra">Ejecutar en vivo</Eyebrow>
-            <h2 className="mt-1 font-display text-2xl leading-tight text-ink">
-              Repite E1–E4 con tus parámetros
-            </h2>
+          <Disclosure
+            title="Ejecutar en vivo"
+            summary="Repite E1–E4 con tus parámetros"
+            className="self-start"
+          >
             <form
-              className="mt-4 space-y-3"
+              className="space-y-3"
               onSubmit={(event) => {
                 event.preventDefault();
                 void runBenchmark();
@@ -385,7 +385,7 @@ export default function BenchmarkPage() {
                 Cada repetición de E3 hace 200 pruebas prove+verify.
               </p>
             </form>
-          </Card>
+          </Disclosure>
         </div>
 
         {loadError && !data ? (
@@ -720,8 +720,6 @@ export default function BenchmarkPage() {
               cifras en vivo no son comparables entre máquinas. El CSV completo
               está disponible con el botón de descarga.
             </div>
-
-            <EducationalWarning />
           </div>
         ) : null}
       </Container>

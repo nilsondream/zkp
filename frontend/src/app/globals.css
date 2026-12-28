@@ -1,35 +1,37 @@
 @import "tailwindcss";
 
 :root {
-  color-scheme: dark;
+  color-scheme: light;
 }
 
 @theme {
-  --color-paper: #09090b;
-  --color-paper-deep: #18181b;
-  --color-card: #111114;
-  --color-ink: #f4f4f5;
-  --color-ink-soft: #a1a1aa;
-  --color-muted: #71717a;
-  --color-andes: #14b8a6;
-  --color-andes-dark: #0d9488;
-  --color-andes-soft: rgba(20, 184, 166, 0.14);
-  --color-terra: #f43f5e;
-  --color-terra-dark: #e11d48;
-  --color-terra-soft: rgba(244, 63, 94, 0.14);
-  --color-gold: #f59e0b;
-  --color-gold-soft: rgba(245, 158, 11, 0.14);
-  --color-line: #27272a;
-  --color-line-strong: #3f3f46;
-  --color-ok: #10b981;
-  --color-ok-soft: rgba(16, 185, 129, 0.14);
-  --color-bad: #ef4444;
-  --color-bad-soft: rgba(239, 68, 68, 0.14);
-  --color-warn: #f59e0b;
-  --color-warn-soft: rgba(245, 158, 11, 0.14);
+  --color-paper: #f8fafc;
+  --color-paper-deep: #f1f5f9;
+  --color-card: #ffffff;
+  --color-ink: #0f172a;
+  --color-ink-soft: #475569;
+  --color-muted: #64748b;
+  --color-andes: #0d6b62;
+  --color-andes-dark: #09524b;
+  --color-andes-soft: rgba(13, 107, 98, 0.09);
+  --color-terra: #c2410c;
+  --color-terra-dark: #9a3412;
+  --color-terra-soft: rgba(194, 65, 12, 0.1);
+  --color-gold: #b45309;
+  --color-gold-soft: rgba(180, 83, 9, 0.1);
+  --color-line: #e2e8f0;
+  --color-line-strong: #cbd5e1;
+  --color-ok: #15803d;
+  --color-ok-soft: rgba(21, 128, 61, 0.09);
+  --color-bad: #b91c1c;
+  --color-bad-soft: rgba(185, 28, 28, 0.08);
+  --color-warn: #b45309;
+  --color-warn-soft: rgba(180, 83, 9, 0.1);
 
-  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.3);
-  --shadow-float: 0 12px 32px -12px rgba(0, 0, 0, 0.6);
+  --font-display: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+
+  --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow-float: 0 14px 34px -18px rgba(15, 23, 42, 0.28);
 }
 
 @layer base {
@@ -45,7 +47,7 @@
   }
 
   ::selection {
-    background: rgba(13, 107, 98, 0.22);
+    background: rgba(13, 107, 98, 0.18);
   }
 
   button,
@@ -58,42 +60,15 @@
 }
 
 @layer utilities {
-  .hero-wash {
-    background-image: radial-gradient(
-        900px 420px at 88% -12%,
-        rgba(13, 107, 98, 0.18),
-        transparent 62%
-      ),
-      radial-gradient(
-        720px 380px at -8% 18%,
-        rgba(189, 86, 49, 0.1),
-        transparent 60%
-      ),
-      linear-gradient(180deg, #fbf6ec 0%, #f7eedf 100%);
-  }
-
-  .andean-lines {
-    background-image: repeating-linear-gradient(
-        135deg,
-        rgba(255, 255, 255, 0.11) 0 2px,
-        transparent 2px 13px
-      ),
-      repeating-linear-gradient(
-        45deg,
-        rgba(255, 255, 255, 0.06) 0 2px,
-        transparent 2px 13px
-      );
-  }
-
   .paper-grid {
     background-image: linear-gradient(
         to right,
-        rgba(27, 36, 48, 0.045) 1px,
+        rgba(15, 23, 42, 0.045) 1px,
         transparent 1px
       ),
       linear-gradient(
         to bottom,
-        rgba(27, 36, 48, 0.045) 1px,
+        rgba(15, 23, 42, 0.045) 1px,
         transparent 1px
       );
     background-size: 28px 28px;

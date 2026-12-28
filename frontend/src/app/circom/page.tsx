@@ -13,7 +13,6 @@ import {
   Card,
   CheckDot,
   Container,
-  EducationalWarning,
   Eyebrow,
   PageIntro,
   SectionHeading,
@@ -243,8 +242,8 @@ export default function CircomPage() {
                   máximo de 60 segundos, y devuelve código de salida y salida
                   limpia de colores ANSI.
                 </p>
-                <div className="mt-3 rounded-xl border border-line bg-[#141c26] px-3.5 py-2.5 font-mono text-[11px] leading-relaxed text-[#d8e2ea]">
-                  <span className="text-[#7fd1c8]">$</span> {status.verify_command}
+                <div className="mt-3 rounded-xl border border-line bg-paper-deep px-3.5 py-2.5 font-mono text-[11px] leading-relaxed text-ink">
+                  <span className="text-andes">$</span> {status.verify_command}
                 </div>
 
                 <div className="mt-4 flex flex-wrap items-center gap-3">
@@ -344,7 +343,7 @@ export default function CircomPage() {
                         ) : null}
                       </div>
                     </div>
-                    <pre className="mt-3 max-h-44 overflow-auto whitespace-pre-wrap break-words rounded-xl border border-line bg-[#141c26] px-3 py-2.5 font-mono text-[11px] leading-relaxed text-[#d8e2ea]">
+                    <pre className="mt-3 max-h-44 overflow-auto whitespace-pre-wrap break-words rounded-xl border border-line bg-paper-deep px-3 py-2.5 font-mono text-[11px] leading-relaxed text-ink">
 {verifyResult.output || "(sin salida)"}
                     </pre>
                     <p className="mt-2 text-[11px] leading-relaxed text-ink-soft">
@@ -467,7 +466,7 @@ export default function CircomPage() {
                     {status.circuit_lines} líneas
                   </Badge>
                 </div>
-                <pre className="max-h-[430px] overflow-auto bg-[#141c26] px-4 py-4 font-mono text-[11px] leading-relaxed text-[#d8e2ea]">
+                <pre className="max-h-[430px] overflow-auto bg-paper-deep px-4 py-4 font-mono text-[11px] leading-relaxed text-ink">
 {status.circuit_source}
                 </pre>
               </Card>
@@ -561,7 +560,7 @@ export default function CircomPage() {
                       </Badge>
                     ) : null}
                   </div>
-                  <pre className="max-h-[280px] overflow-auto bg-[#141c26] px-4 py-4 font-mono text-[11px] leading-relaxed text-[#d8e2ea]">
+                  <pre className="max-h-[280px] overflow-auto bg-paper-deep px-4 py-4 font-mono text-[11px] leading-relaxed text-ink">
 {status.proof
   ? JSON.stringify(status.proof, null, 2)
   : "// proof.json no disponible"}
@@ -572,10 +571,10 @@ export default function CircomPage() {
                   <p className="text-[11px] font-bold uppercase tracking-[0.12em] text-ink-soft">
                     Reconstruir los artefactos
                   </p>
-                  <div className="mt-2 rounded-xl border border-line bg-[#141c26] px-3.5 py-3 font-mono text-[11px] leading-relaxed text-[#d8e2ea]">
+                  <div className="mt-2 rounded-xl border border-line bg-paper-deep px-3.5 py-3 font-mono text-[11px] leading-relaxed text-ink">
                     {status.build_instructions.map((line) => (
                       <p key={line}>
-                        <span className="text-[#7fd1c8]">$</span> {line}
+                        <span className="text-andes">$</span> {line}
                       </p>
                     ))}
                   </div>
@@ -599,8 +598,6 @@ export default function CircomPage() {
                 mismo circuito.
               </p>
             </Callout>
-
-            <EducationalWarning className="mt-4" />
           </>
         ) : null}
       </Container>
