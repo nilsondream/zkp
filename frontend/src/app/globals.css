@@ -1,0 +1,149 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+@theme {
+  --color-paper: #09090b;
+  --color-paper-deep: #18181b;
+  --color-card: #111114;
+  --color-ink: #f4f4f5;
+  --color-ink-soft: #a1a1aa;
+  --color-muted: #71717a;
+  --color-andes: #14b8a6;
+  --color-andes-dark: #0d9488;
+  --color-andes-soft: rgba(20, 184, 166, 0.14);
+  --color-terra: #f43f5e;
+  --color-terra-dark: #e11d48;
+  --color-terra-soft: rgba(244, 63, 94, 0.14);
+  --color-gold: #f59e0b;
+  --color-gold-soft: rgba(245, 158, 11, 0.14);
+  --color-line: #27272a;
+  --color-line-strong: #3f3f46;
+  --color-ok: #10b981;
+  --color-ok-soft: rgba(16, 185, 129, 0.14);
+  --color-bad: #ef4444;
+  --color-bad-soft: rgba(239, 68, 68, 0.14);
+  --color-warn: #f59e0b;
+  --color-warn-soft: rgba(245, 158, 11, 0.14);
+
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-float: 0 12px 32px -12px rgba(0, 0, 0, 0.6);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background: rgba(13, 107, 98, 0.22);
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+@layer utilities {
+  .hero-wash {
+    background-image: radial-gradient(
+        900px 420px at 88% -12%,
+        rgba(13, 107, 98, 0.18),
+        transparent 62%
+      ),
+      radial-gradient(
+        720px 380px at -8% 18%,
+        rgba(189, 86, 49, 0.1),
+        transparent 60%
+      ),
+      linear-gradient(180deg, #fbf6ec 0%, #f7eedf 100%);
+  }
+
+  .andean-lines {
+    background-image: repeating-linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.11) 0 2px,
+        transparent 2px 13px
+      ),
+      repeating-linear-gradient(
+        45deg,
+        rgba(255, 255, 255, 0.06) 0 2px,
+        transparent 2px 13px
+      );
+  }
+
+  .paper-grid {
+    background-image: linear-gradient(
+        to right,
+        rgba(27, 36, 48, 0.045) 1px,
+        transparent 1px
+      ),
+      linear-gradient(
+        to bottom,
+        rgba(27, 36, 48, 0.045) 1px,
+        transparent 1px
+      );
+    background-size: 28px 28px;
+  }
+
+  .barcode {
+    background-image: repeating-linear-gradient(
+      90deg,
+      currentColor 0 2px,
+      transparent 2px 4px,
+      currentColor 4px 5px,
+      transparent 5px 9px,
+      currentColor 9px 12px,
+      transparent 12px 14px,
+      currentColor 14px 15px,
+      transparent 15px 18px
+    );
+  }
+
+  .ticket-cut {
+    position: relative;
+  }
+
+  .ticket-cut::before,
+  .ticket-cut::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    z-index: 3;
+    width: 24px;
+    height: 24px;
+    margin-top: -12px;
+    border: 1px solid var(--color-line-strong);
+    border-radius: 999px;
+    background: var(--color-paper);
+  }
+
+  .ticket-cut::before {
+    left: -12px;
+  }
+
+  .ticket-cut::after {
+    right: -12px;
+  }
+
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}

@@ -10,12 +10,12 @@ Conecta las tres capas del prototipo:
 from __future__ import annotations
 
 from dataclasses import dataclass
-from typing import List, Tuple
+from typing import List, Optional, Tuple
 
 from circuit import validate_with
 from instances import TicketInstance
-from zk_schnorr import (proof_size_bytes, prove, simulate, verify,
-                        verify_interactive)
+from zk_schnorr import (SchnorrProof, proof_size_bytes, prove, simulate,
+                        verify, verify_interactive)
 
 
 @dataclass(frozen=True)
@@ -26,6 +26,8 @@ class ValidationResult:
     simulated_ok: bool
     accepted: bool
     proof_size: int
+    proof: Optional[SchnorrProof] = None
+    simulated: Optional[SchnorrProof] = None
 
     def as_dict(self) -> dict:
         return {
@@ -35,6 +37,16 @@ class ValidationResult:
             "simulated_ok": self.simulated_ok,
             "accepted": self.accepted,
             "proof_size": self.proof_size,
+            "proof": None if self.proof is None else {
+                "commitment": self.proof.commitment,
+                "challenge": self.proof.challenge,
+                "response": self.proof.response,
+            },
+            "simulated": None if self.simulated is None else {
+                "commitment": self.simulated.commitment,
+                "challenge": self.simulated.challenge,
+                "response": self.simulated.response,
+            },
         }
 
 
@@ -51,17 +63,21 @@ def validate_instance(instance: TicketInstance, algorithm: str = "directo",
     proof_ok = False
     simulated_ok = False
     size = 0
+    proof_obj: Optional[SchnorrProof] = None
+    simulated_obj: Optional[SchnorrProof] = None
 
     if circuit_ok:
-        proof = prove(instance.witness.secret,
-                      instance.public.public_key,
-                      instance.context)
-        proof_ok = verify(instance.public.public_key, instance.context, proof)
-        size = proof_size_bytes(proof)
+        proof_obj = prove(instance.witness.secret,
+                          instance.public.public_key,
+                          instance.context)
+        proof_ok = verify(instance.public.public_key, instance.context,
+                          proof_obj)
+        size = proof_size_bytes(proof_obj)
         if with_simulation:
-            simulated = simulate(instance.public.public_key, instance.context)
+            simulated_obj = simulate(instance.public.public_key,
+                                     instance.context)
             simulated_ok = verify_interactive(instance.public.public_key,
-                                              simulated)
+                                              simulated_obj)
 
     return ValidationResult(
         algorithm=algorithm,
@@ -70,6 +86,8 @@ def validate_instance(instance: TicketInstance, algorithm: str = "directo",
         simulated_ok=simulated_ok,
         accepted=circuit_ok and proof_ok,
         proof_size=size,
+        proof=proof_obj,
+        simulated=simulated_obj,
     )
 
 

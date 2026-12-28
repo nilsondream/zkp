@@ -1,0 +1,7 @@
+# Dependencias solo para la API web local y sus pruebas.
+# El nucleo algoritmico (circuit.py, instances.py, zk_schnorr.py, pipeline.py,
+# benchmark.py) sigue sin dependencias externas.
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+httpx>=0.27
